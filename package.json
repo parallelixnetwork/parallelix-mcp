@@ -1,0 +1,45 @@
+{
+  "name": "parallelix-mcp",
+  "version": "0.1.1",
+  "description": "MCP server for the ParalleliX Compute API. Offload parallel inference sub-tasks to a distributed GPU network, paid in $PRLX credits.",
+  "type": "module",
+  "bin": {
+    "parallelix-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "parallelix",
+    "inference",
+    "depin",
+    "claude"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/parallelixnetwork/parallelix-mcp.git"
+  },
+  "homepage": "https://parallelix.io",
+  "bugs": {
+    "url": "https://github.com/parallelixnetwork/parallelix-mcp/issues"
+  }
+}
